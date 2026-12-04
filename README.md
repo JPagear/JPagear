@@ -71,14 +71,6 @@ Bash · Terraform · Ansible · Docker
 
 ---
 
-## GitHub Activity
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=JPagear&amp;show_icons=true&amp;theme=dark&amp;hide_title=true&amp;count_private=true&amp;hide_border=true" alt="GitHub stats" height="165" />
-</p>
-
----
-
 ## Background
 
 - CTESP — Redes e Sistemas Informáticos (ESTGA)
