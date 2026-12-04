@@ -74,6 +74,7 @@ Bash · Terraform · Ansible · Docker
 ## Background
 
 - CTESP — Redes e Sistemas Informáticos (ESTGA)
+- CET - Especialista em Cibersegurança (IEFP)
 - Hands-on coursework: networking, systems administration, cloud infrastructure, distributed systems
 
 ---
